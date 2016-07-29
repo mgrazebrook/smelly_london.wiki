@@ -5,6 +5,10 @@ Here's a check-list of things you may want to install or set up (you probably al
 **git hub** account so you can access the project as a collaborator:
 https://github.com/mgrazebrook/smelly_london
 
+**git** You'll need this to check out the software and make changes https://git-scm.com/downloads
+
+(optional) **tools for working with git*, though between git and PyCharm you may already have enough: https://git-scm.com/downloads/guis
+
 **Python 3.5** distribution - we're using the Anaconda python distribution as it comes with some packages we'd otherwise need to install separately:
 https://www.continuum.io/downloads
 
