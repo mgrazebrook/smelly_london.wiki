@@ -5,3 +5,5 @@ Smelly London is a project to create maps using data from a century and a half o
 ## Contents
 
 [Tools and Environment](Smelly London Tools and Environment)
+
+[Requirements and design notes](Requirements and design notes)
