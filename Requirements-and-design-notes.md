@@ -4,8 +4,11 @@ Note page numbers but discard them from the text. Hits should be tagged with the
 
 Read the whole corpus and search for non-ASCII characters. Use the results to spec out a pre-processor. Other pre-processing things to consider include: keeping track of page numbers; hyphens and split lines; sentences ending on the next page; archaic spellings.
 
+Mapping ideas
+
 1. The 1745 Roque map used on LocatingLondon, which has a full geocoder/gazetteer available, can be considered.
 2. Perhaps using a modern geocoder for a first pass, then checking manually and setting any locations not matched from the modern coding by using a 19thC georeferenced map.
 3. Check [Layers of London](http://blog.history.ac.uk/2016/01/heritage-lottery-funding-for-ihrs-layers-of-london-project/)  and follow their progress.
+4. [CARTO](https://carto.com/)
 
 
