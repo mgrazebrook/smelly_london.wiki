@@ -4,6 +4,10 @@ Note page numbers but discard them from the text. Hits should be tagged with the
 
 Read the whole corpus and search for non-ASCII characters. Use the results to spec out a pre-processor. Other pre-processing things to consider include: keeping track of page numbers; hyphens and split lines; sentences ending on the next page; archaic spellings.
 
+Collocation with NLTK will be usful - eg. offensive smell
+Named entity recognition with NLTK
+NLTK book available online - http://www.nltk.org/book/
+
 Mapping ideas
 
 1. The 1745 Roque map used on LocatingLondon, which has a full geocoder/gazetteer available, can be considered.
